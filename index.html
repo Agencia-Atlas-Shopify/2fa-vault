@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2FA Vault — Soporte / Support</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --accent: #4a5cf0;
+    --bg: #f5f6fb;
+    --card: #ffffff;
+    --text: #1c1d23;
+    --muted: #5d6070;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15161c; --card: #1f2029; --text: #f0f1f5; --muted: #9a9dac; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, #6b5cf2 0%, #2e73f5 100%);
+    color: #fff; text-align: center; padding: 56px 20px 48px;
+  }
+  header img { width: 96px; height: 96px; }
+  header h1 { margin: 12px 0 4px; font-size: 2rem; }
+  header p { margin: 0; opacity: 0.9; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  .card {
+    background: var(--card); border-radius: 14px; padding: 24px 28px; margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  h2 { font-size: 1.15rem; margin: 0 0 10px; }
+  h3 { font-size: 1rem; margin: 18px 0 4px; }
+  p, li { color: var(--muted); margin: 6px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  kbd {
+    background: rgba(125,125,160,0.18); border-radius: 4px; padding: 1px 6px;
+    font-family: ui-monospace, monospace; font-size: 0.9em;
+  }
+  .lang-divider { text-align: center; color: var(--muted); margin: 40px 0 24px; font-size: 0.9rem; letter-spacing: 2px; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding-bottom: 40px; }
+  footer a { margin: 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="2FA Vault">
+  <h1>2FA Vault</h1>
+  <p>Tus códigos de verificación en dos pasos, en la barra de menús de tu Mac</p>
+</header>
+<main>
+
+  <div class="card">
+    <h2>Contacto / Contact</h2>
+    <p>¿Necesitas ayuda? Escríbenos y respondemos en 24–48 h.<br>
+    Need help? Email us — we reply within 24–48 h.</p>
+    <p><a href="mailto:app@theatlas.es?subject=2FA%20Vault%20Support">app@theatlas.es</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Preguntas frecuentes</h2>
+
+    <h3>¿Cómo añado una cuenta?</h3>
+    <p>Pulsa el icono de la llave en la barra de menús → <strong>+</strong>. Puedes pegar un enlace <kbd>otpauth://</kbd>, un secreto base32, elegir una imagen con el código QR o importar directamente desde el portapapeles: haz una captura del QR con <kbd>⇧⌃⌘4</kbd> y pulsa «Desde el portapapeles».</p>
+
+    <h3>¿Cómo migro desde Google Authenticator?</h3>
+    <p>En el móvil: Google Authenticator → Ajustes → <strong>Transferir cuentas → Exportar cuentas</strong>. Aparece un código QR. En el Mac, captúralo con <kbd>⇧⌃⌘4</kbd> (va al portapapeles) y en 2FA Vault pulsa <strong>+ → Desde el portapapeles</strong>. Todas las cuentas se importan de golpe.</p>
+
+    <h3>¿Dónde se guardan mis secretos?</h3>
+    <p>Exclusivamente en el Llavero (Keychain) de tu Mac, cifrados por el sistema. Nunca salen de tu equipo: no hay nube, ni cuentas, ni servidores nuestros.</p>
+
+    <h3>¿Qué pasa si pierdo el Mac o borro la app?</h3>
+    <p>Los secretos no se pueden recuperar desde fuera de tu Mac (es una garantía de seguridad). Mantén siempre otro dispositivo con tus códigos o guarda los códigos de recuperación que ofrece cada servicio al activar la verificación en dos pasos.</p>
+
+    <h3>¿Cómo pongo el widget?</h3>
+    <p>Clic derecho en el escritorio → <strong>Editar widgets</strong> → busca «2FA Vault» y arrástralo. El widget muestra los códigos sin ver nunca tus secretos.</p>
+
+    <h3>¿Por qué el código sale en naranja?</h3>
+    <p>Quedan menos de 5 segundos para que caduque. Espera al siguiente ciclo si lo vas a usar.</p>
+  </div>
+
+  <div class="lang-divider">— ENGLISH —</div>
+
+  <div class="card">
+    <h2>Frequently asked questions</h2>
+
+    <h3>How do I add an account?</h3>
+    <p>Click the key icon in the menu bar → <strong>+</strong>. Paste an <kbd>otpauth://</kbd> link or a base32 secret, pick a QR image, or import straight from the clipboard: screenshot the QR with <kbd>⇧⌃⌘4</kbd> and press “From Clipboard”.</p>
+
+    <h3>How do I migrate from Google Authenticator?</h3>
+    <p>On your phone: Google Authenticator → Settings → <strong>Transfer accounts → Export accounts</strong>. A QR code appears. On your Mac, capture it with <kbd>⇧⌃⌘4</kbd> and press <strong>+ → From Clipboard</strong> in 2FA Vault. All accounts import at once.</p>
+
+    <h3>Where are my secrets stored?</h3>
+    <p>Exclusively in your Mac's Keychain, encrypted by the system. They never leave your machine — no cloud, no accounts, no servers of ours.</p>
+
+    <h3>What if I lose my Mac or delete the app?</h3>
+    <p>Secrets cannot be recovered from outside your Mac (that's a security guarantee). Always keep a second device with your codes, or store the recovery codes each service gives you when enabling two-factor authentication.</p>
+  </div>
+
+</main>
+<footer>
+  <a href="privacy.html">Política de privacidad / Privacy Policy</a>
+  <p>© 2026 José Daniel Expósito Marco</p>
+</footer>
+</body>
+</html>
